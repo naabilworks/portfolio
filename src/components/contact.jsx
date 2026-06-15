@@ -3,18 +3,18 @@ import { useState, useEffect } from "react";
 const contacts = [
   {
     label: "Email",
-    value: "naabilmaulana@gmail.com",
-    link: "mailto:naabilmaulana@gmail.com",
+    value: "contact.naabil@gmail.com",
+    link: "mailto:contact.naabil@gmail.com",
   },
   {
     label: "GitHub",
-    value: "github.com/resourcevisual",
-    link: "https://github.com/resourcevisual",
+    value: "github.com/naabilworks",
+    link: "https://github.com/naabilworks",
   },
   {
     label: "LinkedIn",
     value: "linkedin.com/in/naabilmaulana",
-    link: "https://linkedin.com",
+    link: "https://www.linkedin.com/in/naabil-maulana-6ba9032b7",
   },
 ];
 

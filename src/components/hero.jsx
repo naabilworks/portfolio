@@ -97,7 +97,7 @@ const Hero = () => {
       <div style={s.top} className="ha">
         <div>
           <p style={s.sm}>Bandung, Indonesia</p>
-          <p style={s.bd}>Portfolio 2025</p>
+          <p style={s.bd}>Portfolio 2026</p>
           <p style={s.sm}>Naabil Maulana</p>
         </div>
         <div style={s.statusWrap}>
@@ -137,9 +137,9 @@ const Hero = () => {
 
       {/* FOOTER — stack vertikal di mobile */}
       <div style={s.footer} className="ha">
-        <span style={s.footerTxt}>© 2025 Naabil Maulana</span>
+        <span style={s.footerTxt}>© 2026 Naabil Maulana</span>
         {!isMobile && (
-          <span style={s.footerTxt}>Information Systems · Universitas</span>
+          <span style={s.footerTxt}>Information Systems · Telkom University</span>
         )}
       </div>
 

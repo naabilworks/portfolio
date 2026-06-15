@@ -125,7 +125,7 @@ export default function Footer() {
               lineHeight: "1.8",
             }}
           >
-            © 2025
+            © 2026
             <br />
             All Rights Reserved
           </p>

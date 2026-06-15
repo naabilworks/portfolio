@@ -1,13 +1,19 @@
 import { useState, useEffect, useRef } from "react";
 
+// ✅ Import Google Font DM Serif Display
+const fontLink = document.createElement("link");
+fontLink.href = "https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap";
+fontLink.rel = "stylesheet";
+document.head.appendChild(fontLink);
+
 const projects = [
   {
     num: "01",
     title: "ShiftMate Café",
     type: "Mobile App",
     tags: ["Flutter", "SQLite", "Dart"],
-    year: "2024",
-    link: "https://github.com/resourcevisual",
+    year: "2026",
+    link: "https://github.com/naabilworks",
     image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80",
   },
   {
@@ -15,8 +21,8 @@ const projects = [
     title: "Kasirin POS",
     type: "SaaS · Mobile App",
     tags: ["Flutter", "UI/UX", "Figma"],
-    year: "2024",
-    link: "https://github.com/resourcevisual",
+    year: "2026",
+    link: "https://github.com/naabilworks",
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
   },
   {
@@ -25,7 +31,7 @@ const projects = [
     type: "Web · Design",
     tags: ["React", "Vite", "GSAP"],
     year: "2025",
-    link: "https://github.com/resourcevisual",
+    link: "https://github.com/naabilworks",
     image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80",
   },
   {
@@ -33,7 +39,7 @@ const projects = [
     title: "Senja Coffee",
     type: "Brand Identity",
     tags: ["Figma", "Branding"],
-    year: "2024",
+    year: "2025",
     link: "https://github.com/naabilworks",
     image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
   },
@@ -48,6 +54,8 @@ const useWindowWidth = () => {
   }, []);
   return width;
 };
+
+const SERIF = "'DM Serif Display', Georgia, serif";
 
 const SelectedWorks = () => {
   const [hovered, setHovered] = useState(null);
@@ -142,7 +150,6 @@ const SelectedWorks = () => {
             <p style={{ margin: 0, fontSize: "0.75rem", fontWeight: "700", letterSpacing: "0.18em", textTransform: "uppercase", color: "#0A0A0A" }}>Selected Works</p>
           </div>
         ) : (
-          // ✅ FIX: hapus position sticky & top, sidebar diam di atas
           <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", alignSelf: "start" }}>
             <span style={{ fontSize: "0.75rem", fontWeight: "700", letterSpacing: "0.25em", color: "#A0A0A0" }}>02</span>
             <div>
@@ -153,14 +160,16 @@ const SelectedWorks = () => {
         )}
 
         <div style={{ width: "100%" }}>
+          {/* ✅ Heading pakai DM Serif Display seperti di About */}
           <h2
             style={{
               margin: 0,
               marginBottom: isMobile ? "3rem" : "6rem",
-              fontSize: isMobile ? "clamp(2.5rem, 12vw, 3.5rem)" : "clamp(3.5rem, 7vw, 6.5rem)",
-              lineHeight: "0.95",
-              letterSpacing: "-0.04em",
-              fontWeight: "800",
+              fontFamily: SERIF,
+              fontSize: isMobile ? "clamp(2.5rem, 12vw, 4rem)" : "clamp(4rem, 8vw, 8rem)",
+              lineHeight: "0.92",
+              letterSpacing: "-0.02em",
+              fontWeight: "400",
               color: "#0A0A0A",
             }}
           >
@@ -198,7 +207,7 @@ const SelectedWorks = () => {
                   <span
                     style={{
                       fontSize: isMobile ? "1.2rem" : "clamp(2rem, 4vw, 3.5rem)",
-                      fontWeight: "800",
+                      fontWeight: "900",
                       lineHeight: "1",
                       width: isMobile ? "44px" : "80px",
                       flexShrink: 0,
@@ -226,13 +235,15 @@ const SelectedWorks = () => {
                         transform: isHovered ? "translateX(15px)" : "translateX(0)",
                       }}
                     >
+                      {/* ✅ Judul project pakai DM Serif Display */}
                       <h3
                         style={{
                           margin: 0,
+                          fontFamily: SERIF,
                           fontSize: isMobile ? "1.4rem" : "clamp(1.75rem, 3.5vw, 2.5rem)",
-                          fontWeight: "800",
+                          fontWeight: "400",
                           lineHeight: "1.1",
-                          letterSpacing: "-0.03em",
+                          letterSpacing: "-0.02em",
                           color: "#0A0A0A",
                           transition: T,
                         }}
