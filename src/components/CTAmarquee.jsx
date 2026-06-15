@@ -89,7 +89,7 @@ const s = {
     fontSize: "clamp(2rem,4vw,4rem)",
     fontWeight: "900",
     letterSpacing: "-0.04em",
-    color: "#FFFFFF",
+    color: "#FF4D7E",
     lineHeight: 1,
   },
 

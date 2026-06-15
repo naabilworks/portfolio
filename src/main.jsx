@@ -1,11 +1,19 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import App from './App.jsx'
+import './index.css'
 
-import App from "./App";
-import "./index.css";
+// iOS Safari 100vh fix — jalanin sekali saat app load
+const setVh = () => {
+  const vh = window.innerHeight * 0.01;
+  document.documentElement.style.setProperty('--vh', `${vh}px`);
+};
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+setVh();
+window.addEventListener('resize', setVh);
+
+ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <App />
-  </React.StrictMode>
-);
+  </React.StrictMode>,
+)
