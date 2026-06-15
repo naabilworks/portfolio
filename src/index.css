@@ -1,0 +1,88 @@
+.hero{
+  position:relative;
+  width:100%;
+  height:100vh;
+  background:#000;
+  overflow:hidden;
+}
+
+.hero-center{
+  position:absolute;
+  left:50%;
+  top:56%;
+  transform:translate(-50%,-50%);
+  width:100%;
+}
+
+.hero-title{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.title-line{
+  display:block;
+  font-size:clamp(6rem,11vw,12rem);
+  font-weight:900;
+  line-height:.82;
+  letter-spacing:-0.08em;
+  text-transform:uppercase;
+  color:#fff;
+  text-align:center;
+}
+
+.hero-footer{
+  position:absolute;
+  left:60px;
+  right:60px;
+  bottom:50px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+
+  z-index:10;
+}
+
+.hero-role{
+  color:rgba(255,255,255,.65);
+  font-size:12px;
+  line-height:2;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+
+.hero-portfolio{
+  color:#fff;
+  font-size:12px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+
+@media(max-width:768px){
+
+  .title-line{
+    font-size:clamp(4rem,16vw,7rem);
+  }
+
+  .hero-footer{
+    left:20px;
+    right:20px;
+    bottom:20px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+  }
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  overflow-x:hidden;
+}
