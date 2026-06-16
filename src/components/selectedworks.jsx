@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import BrewImg from "../assets/Brew.jpeg";
 
 // ✅ Import Google Font DM Serif Display
 const fontLink = document.createElement("link");
@@ -8,14 +9,14 @@ document.head.appendChild(fontLink);
 
 const projects = [
   {
-    num: "01",
-    title: "ShiftMate Café",
-    type: "Mobile App",
-    tags: ["Flutter", "SQLite", "Dart"],
-    year: "2026",
-    link: "https://github.com/naabilworks",
-    image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80",
-  },
+  num: "01",
+  title: "Brew Dashboard",
+  type: "SaaS · Web App",
+  tags: ["React", "Vite", "Tailwind"],
+  year: "2026",
+  link: "https://saasdashboardbrewcafe.vercel.app/",
+  image: BrewImg, // ← pakai variable import
+},
   {
     num: "02",
     title: "Kasirin POS",
