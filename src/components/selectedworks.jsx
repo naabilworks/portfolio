@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import BrewImg from "../assets/Brew.jpeg";
+import CafeImg from "../assets/cafe.jpeg";
+import DiagramImg from "../assets/diagram.jpeg";
 
 // Import Google Font DM Serif Display
 const fontLink = document.createElement("link");
@@ -10,12 +11,12 @@ document.head.appendChild(fontLink);
 const projects = [
   {
     num: "01",
-    title: "Brew Dashboard",
+    title: "Cafe Management",
     type: "SaaS · Web App",
     tags: ["React", "Vite", "Tailwind"],
     year: "2026",
     link: "https://saasdashboardbrewcafe.vercel.app/",
-    image: BrewImg,
+    image: CafeImg,
     hasDetail: true,
     detail: {
       headline: "A modern café management dashboard built for clarity and speed.",
@@ -33,13 +34,27 @@ const projects = [
   },
   {
     num: "02",
-    title: "Kasirin POS",
-    type: "SaaS · Mobile App",
-    tags: ["Flutter", "UI/UX", "Figma"],
+    title: "Cafe Website",
+    type: "Web · Brand Identity",
+    tags: ["React", "Vite", "Tailwind", "Vercel"],
     year: "2026",
-    link: "https://github.com/naabilworks",
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
-    hasDetail: false,
+    link: "https://diagramcoffee.vercel.app/",
+    // --- REVISI: Gambar dipaksa menjadi rasio 16:9 melalui parameter URL ---
+    image: DiagramImg,
+    hasDetail: true,
+    detail: {
+      headline: "A fully responsive and artisanal coffee brand website.",
+      description:
+        "Built as a digital storefront for a specialty coffee roastery, this website combines elegant typography with a seamless user experience. It showcases the brand's philosophy, menu, gallery, and location — all wrapped in a warm, premium aesthetic.",
+      highlights: [
+        "Custom font pairing (Script + Sans-Bold) for a premium feel",
+        "Smooth scroll animations & IntersectionObserver triggers",
+        "Interactive menu grid and responsive masonry gallery layout",
+        "Deployed on Vercel with continuous integration",
+      ],
+      role: "Solo · Design & Development",
+      duration: "1 week",
+    },
   },
   {
     num: "03",
@@ -58,7 +73,7 @@ const projects = [
     tags: ["Figma", "Branding"],
     year: "2025",
     link: "https://github.com/naabilworks",
-    image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+    image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80",
     hasDetail: false,
   },
 ];
@@ -162,7 +177,7 @@ const ProjectModal = ({ project, onClose }) => {
           ✕
         </button>
 
-        {/* Hero Image — rasio 16:9 penuh, tidak terpotong */}
+        {/* Hero Image — rasio 16:9 penuh, TIDAK TERPOTONG */}
         <div
           style={{
             width: "100%",
@@ -181,7 +196,8 @@ const ProjectModal = ({ project, onClose }) => {
               inset: 0,
               width: "100%",
               height: "100%",
-              objectFit: "contain",
+              // --- REVISI: Tetap pakai contain agar gambar 16:9 yang baru tidak terpotong ---
+              objectFit: "contain", 
               objectPosition: "center",
               display: "block",
             }}
@@ -621,7 +637,6 @@ const SelectedWorks = () => {
                         >
                           {p.year}
                         </span>
-                        {/* Kecil indicator: jika project punya detail, tampil "→" saat hover */}
                         {p.hasDetail && (
                           <span
                             style={{
